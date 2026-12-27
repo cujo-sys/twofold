@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Twofold privacy policy</title>
+    <meta name="description" content="What Twofold reads through Plaid, how it is used, where it is kept, and how the two people who use it can have it deleted.">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icon-1024.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the main part of the page</a>
+
+    <header class="top">
+      <div class="top-in">
+        <a class="brand" href="index.html">
+          <img src="icon.svg" alt="" width="28" height="28">
+          Twofold
+        </a>
+        <nav class="nav" aria-label="Pages">
+          <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="privacy.html" aria-current="page">Privacy policy</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="page">
+        <div class="open">
+          <h1 class="title">Privacy policy</h1>
+          <p class="dated">Effective 26 December 2026</p>
+          <p class="note">Twofold is a private money app that two people in one household run on their own computer. This policy says what it reads about them, what it does with that, and how they can have it deleted.</p>
+        </div>
+
+        <section class="sec" aria-labelledby="responsible">
+          <h2 id="responsible">Who is responsible</h2>
+          <div class="body">
+            <p>Twofold is run by one private household, for its own use. It is not a company and it is not commercial. It has no customers, it sells nothing and it carries no advertising.</p>
+            <p>The member of the household who set Twofold up is responsible for it and for what this policy says.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="applies">
+          <h2 id="applies">Who this applies to</h2>
+          <div class="body">
+            <p>The two people in that household. They are the only people who can sign in to Twofold, so they are its only users. Twofold has no sign-up, and once both of them have a sign-in it refuses to add anyone else.</p>
+            <p>Each of the two can see everything in Twofold, including the accounts the other one linked.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="reads">
+          <h2 id="reads">What Twofold reads</h2>
+          <div class="body">
+            <p>When one of the two people links a bank, Twofold asks Plaid for the following about the accounts shared with it. Each bank, account and transaction also comes with a reference that Plaid gives it. Plaid’s answers can hold more about an account or a transaction than is listed here, such as where a purchase was made. Twofold does not keep the rest.</p>
+            <dl class="lines">
+              <div>
+                <dt>Accounts</dt>
+                <dd>The account’s name and the bank’s official name for it, its type (such as checking or credit card), the last few digits of its number, its current and available balance, and the limit on a credit card.</dd>
+              </div>
+              <div>
+                <dt>Transactions</dt>
+                <dd>For each one: the date, the amount, the bank’s description, the merchant’s name, a category, whether it is still pending, and the web address of the merchant’s logo. Twofold asks for up to two years of history from before the bank was linked. After that it checks for new transactions about every six hours while it is running.</dd>
+              </div>
+              <div>
+                <dt>The connection</dt>
+                <dd>The bank’s name, whether the connection is working or needs signing in to again, whether the bank’s older history has arrived yet, when the permission given at the bank runs out, and when Plaid last read the bank.</dd>
+              </div>
+              <div>
+                <dt>Loans and investments</dt>
+                <dd>Twofold asks permission to see these accounts so that their balances count toward net worth. It does not read holdings, trades or the terms of a loan.</dd>
+              </div>
+            </dl>
+
+            <h3>What Twofold never receives</h3>
+            <p>Bank sign-in details. The user name, password and any security code for a bank are typed into Plaid’s own window, or into the bank’s own page that it opens, and never reach Twofold. Plaid’s window hands Twofold the name of the bank, the accounts that were picked and a one-time code. Twofold exchanges the code with Plaid for a token that lets it read those accounts.</p>
+            <p>Twofold does not ask Plaid for full account or routing numbers, or for the account holder’s name, address, phone number or email address.</p>
+
+            <h3>What the two people add themselves</h3>
+            <p>A first name and a password each. Then the choices they make in Twofold: whose each account is and whether to hide it, the category of a transaction or a merchant, notes on transactions, transactions to leave out of the totals, whether a merchant counts as a subscription, a bill or neither, budgets, which flags they have marked as sorted or as fine, and settings, which include the household’s own Plaid keys.</p>
+            <p>Twofold also notes when each person signed in and when they last opened it, so that it can end a sign-in after 30 days and show what is new since the last visit.</p>
+            <p>It keeps no record of where a person signs in from. To slow down password guessing it counts recent tries by the device’s address, in memory only, and the count is gone when Twofold is closed.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="consent">
+          <h2 id="consent">Consent, and how to withdraw it</h2>
+          <div class="body">
+            <p>Twofold reads a bank only after one of the two people links it. Linking opens Plaid’s window. There the person picks their bank, signs in to it, and agrees to share their accounts with Twofold. A new bank can be linked only at the computer that runs Twofold, by someone who is signed in.</p>
+            <p>Either person can withdraw that consent at any time.</p>
+            <dl class="lines">
+              <div>
+                <dt>In Twofold</dt>
+                <dd>On the Banks screen, “Remove this bank” ends the link at Plaid and deletes that bank’s accounts and transactions from Twofold.</dd>
+              </div>
+              <div>
+                <dt>For some accounts only</dt>
+                <dd>“Sign in again or change accounts” opens Plaid’s window for that bank, where accounts can be added or taken away. Twofold stops reading an account that is taken away and clears its balance. Its earlier transactions stay until the bank is removed.</dd>
+              </div>
+              <div>
+                <dt>At Plaid</dt>
+                <dd>Plaid’s own portal at <a class="nw" href="https://my.plaid.com" rel="noreferrer">my.plaid.com</a> shows a person their connections and lets them end one, or delete their data from Plaid’s systems.</dd>
+              </div>
+            </dl>
+            <p>If access is ended at Plaid or at the bank, and not in Twofold, Twofold can read nothing new from that bank. What it already holds stays on the computer until the bank is removed in Twofold.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="use">
+          <h2 id="use">How the information is used</h2>
+          <div class="body">
+            <p>For one thing: to show the two people their own money. Twofold uses what it reads to list their accounts and balances, find subscriptions and recurring bills, flag charges that are worth a second look, show where the money goes, compare money in with money out, and add up net worth.</p>
+            <p>It is not used for advertising, and it is not sold or passed on.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="storage">
+          <h2 id="storage">Storage and protection</h2>
+          <div class="body">
+            <dl class="lines">
+              <div>
+                <dt>Where it is kept</dt>
+                <dd>On the household’s own computer, in Twofold’s data folder: one database file, with the key described below in a file beside it. Twofold makes no copy anywhere else, and it tells browsers not to keep a copy of the figures it sends them. A backup is a copy of that folder that the household makes itself.</dd>
+              </div>
+              <div>
+                <dt>Reaching the app</dt>
+                <dd>Twofold is set to listen only on the computer it runs on, not on the home network and not on the internet. A phone can open it only through Tailscale, a private network between the household’s own devices that encrypts what passes over it.</dd>
+              </div>
+              <div>
+                <dt>Signing in</dt>
+                <dd>Each person signs in with their own password, of at least eight characters. Twofold stores only a scrambled form of it (a salted scrypt hash), which cannot be turned back into the password. After eight wrong tries in ten minutes from one device, it refuses more until the ten minutes have passed.</dd>
+              </div>
+              <div>
+                <dt>Staying signed in</dt>
+                <dd>A sign-in is remembered for 30 days by a cookie that scripts on the page cannot read, and that the browser does not send with requests from other websites. Twofold stores only a fingerprint of it. Signing out ends it at once, and changing a password signs that person out on their other devices. The browser also remembers two small choices: who signed in last on that device, and whose money was being shown.</dd>
+              </div>
+              <div>
+                <dt>Without a sign-in</dt>
+                <dd>No account, balance or transaction can be read. The sign-in screen is given the two first names and a little about the setup, such as how many banks are linked.</dd>
+              </div>
+              <div>
+                <dt>Bank connections</dt>
+                <dd>The tokens that let Twofold read a bank, and its secret Plaid key, are encrypted with <span class="nw">AES-256-GCM</span>. The key is random, made on the computer the first time Twofold runs, and kept in its own file beside the database. A copy of the database file alone cannot unlock them. A copy of the whole folder can.</dd>
+              </div>
+              <div>
+                <dt>If a new bank cannot be saved</dt>
+                <dd>Twofold holds on to the link so that it is not lost. The browser tab at the computer keeps Plaid’s result for up to 30 minutes. The link itself, still encrypted, can wait in a file in the data folder, to be saved when Twofold next starts.</dd>
+              </div>
+              <div>
+                <dt>Balances and transactions</dt>
+                <dd>These are ordinary records in the database file. Twofold does not encrypt them itself, so they are as safe as the computer they are on.</dd>
+              </div>
+              <div>
+                <dt>Talking to Plaid</dt>
+                <dd>Every request Twofold makes to Plaid goes over an encrypted connection.</dd>
+              </div>
+              <div>
+                <dt>Other websites</dt>
+                <dd>Twofold refuses any request to change something unless it comes from its own pages, and it does not answer under a web address it does not expect. Its pages may load scripts only from Twofold itself and from Plaid, and other sites cannot show them inside a frame.</dd>
+              </div>
+              <div>
+                <dt>The log</dt>
+                <dd>Twofold writes what goes wrong in its own window on the computer, and keeps no log file. What it writes about a failed bank check never includes a Plaid key or a bank token.</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="sharing">
+          <h2 id="sharing">Sharing</h2>
+          <div class="body">
+            <p>Twofold does not share the information with anyone. It is not sold, and it is not given to advertisers, data brokers or any other business.</p>
+            <p>The only outside service Twofold contacts is Plaid, which is where the information comes from. To fetch it, Twofold sends Plaid its own Plaid keys and the token for the bank it is reading. When a bank is linked, or signed in to again, it also sends a short label that says which of the two people linked it. The label holds no name.</p>
+            <p>The app’s screens load Plaid’s window and the logos of merchants from Plaid. Nothing else on them comes from outside the computer.</p>
+            <p>Plaid handles what it collects under its own <a href="https://plaid.com/legal/#end-user-privacy-policy" rel="noreferrer">End User Privacy Policy</a>.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="keeping">
+          <h2 id="keeping">Keeping and deleting</h2>
+          <div class="body">
+            <p>Twofold keeps a bank’s accounts and transactions for as long as that bank stays linked. It does not clear out old ones, because it compares one month and one year with another.</p>
+            <p>Either person can remove a bank at any time, without asking anyone.</p>
+            <dl class="lines">
+              <div>
+                <dt>One bank</dt>
+                <dd>Press “Remove this bank” on the Banks screen. Twofold first tells Plaid to end the link. Then it deletes the bank, its accounts, their balance history, every transaction from them, and any notes or category changes on those transactions. If Plaid cannot be reached, nothing is removed, and the person can try again. If Twofold can no longer end the link itself, because its key file or its Plaid keys have changed, it says so and offers to remove the bank from Twofold only. The link then stays at Plaid until it is ended there.</dd>
+              </div>
+              <div>
+                <dt>Everything</dt>
+                <dd>Remove every bank. Then, at the computer, close Twofold and delete its data folder. That removes everything in it, including what removing a bank leaves behind, such as budgets, choices about merchants, marks on old flags, settings, the two sign-ins and the key file.</dd>
+              </div>
+              <div>
+                <dt>Backups</dt>
+                <dd>A backup keeps what it held when it was made. It is deleted by deleting that copy.</dd>
+              </div>
+              <div>
+                <dt>What Plaid holds</dt>
+                <dd>Plaid’s own records are separate from Twofold. A person can delete their data from Plaid’s systems at <a class="nw" href="https://my.plaid.com" rel="noreferrer">my.plaid.com</a>.</dd>
+              </div>
+            </dl>
+            <p>A sign-in stops working after 30 days, or at once on signing out.</p>
+            <p>Either person can also download the transactions as a spreadsheet file from the Transactions screen.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="website">
+          <h2 id="website">This website</h2>
+          <div class="body">
+            <p>These two pages are separate from the app. They set no cookies, run no scripts, load nothing from other sites and have no forms. Whoever hosts the pages can see the ordinary details of a visit, such as the internet address it came from. Twofold does not receive those.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="children">
+          <h2 id="children">Children</h2>
+          <div class="body">
+            <p>Twofold is not directed to children. It has no sign-up, and its only users are the two members of the household that runs it.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="changes">
+          <h2 id="changes">Changes to this policy</h2>
+          <div class="body">
+            <p>If this policy changes, the new version is published on this page and the date at the top changes.</p>
+          </div>
+        </section>
+
+        <section class="sec" aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <div class="body">
+            <p>Questions about this policy, or about the information Twofold holds, can be sent through <a href="https://github.com/cujo-sys/twofold/issues">the project’s contact page</a>.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-in">
+        <div class="foot-links">
+          <span class="foot-name">Twofold</span>
+          <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+          </ul>
+        </div>
+        <p>A private, non-commercial app for one household.</p>
+      </div>
+    </footer>
+  </body>
+</html>
