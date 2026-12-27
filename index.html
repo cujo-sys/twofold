@@ -137,11 +137,11 @@
             <dl class="lines">
               <div>
                 <dt>Signing in</dt>
-                <dd>Each person has their own password, of at least eight characters. Twofold keeps only a scrambled form of it, which cannot be turned back into the password. After eight wrong tries in ten minutes from one device, it refuses more until the ten minutes have passed.</dd>
+                <dd>Each person has their own password, of at least eight characters, and can add a second step: a six-digit code from an authenticator app on their phone, asked for after the password. Twofold will not open Plaid’s window for a real bank for a person who has not turned the second step on. It keeps only a scrambled form of the password, which cannot be turned back into the password. After eight wrong tries at a password in ten minutes from one device, or five wrong codes in ten minutes for one person, it refuses more until the ten minutes have passed.</dd>
               </div>
               <div>
                 <dt>Staying signed in</dt>
-                <dd>A sign-in lasts 30 days on a device, and signing out ends that sign-in at once. Changing a password signs that person out on their other devices.</dd>
+                <dd>A sign-in lasts 30 days on a device, and signing out ends that sign-in at once. Changing a password, or turning on the second step, signs that person out on their other devices.</dd>
               </div>
               <div>
                 <dt>Without a sign-in</dt>
@@ -149,7 +149,7 @@
               </div>
               <div>
                 <dt>Bank connections</dt>
-                <dd>The tokens that let Twofold read a bank, and its secret Plaid key, are encrypted with <span class="nw">AES-256-GCM</span>. The key that unlocks them is kept in its own file beside the database.</dd>
+                <dd>The tokens that let Twofold read a bank, its secret Plaid key, and the key behind each person’s sign-in codes are encrypted with <span class="nw">AES-256-GCM</span>. The key that unlocks them is kept in its own file beside the database.</dd>
               </div>
               <div>
                 <dt>Balances and transactions</dt>

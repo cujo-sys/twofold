@@ -84,9 +84,9 @@
             <p>Twofold does not ask Plaid for full account or routing numbers, or for the account holder’s name, address, phone number or email address.</p>
 
             <h3>What the two people add themselves</h3>
-            <p>A first name and a password each. Then the choices they make in Twofold: whose each account is and whether to hide it, the category of a transaction or a merchant, notes on transactions, transactions to leave out of the totals, whether a merchant counts as a subscription, a bill or neither, budgets, which flags they have marked as sorted or as fine, and settings, which include the household’s own Plaid keys, the two codes that let Twofold ask Plaid for information.</p>
+            <p>A first name and a password each, and for a person who has turned on the second step at sign-in, the key behind its codes and eight recovery codes. Then the choices they make in Twofold: whose each account is and whether to hide it, the category of a transaction or a merchant, notes on transactions, transactions to leave out of the totals, whether a merchant counts as a subscription, a bill or neither, budgets, which flags they have marked as sorted or as fine, and settings, which include the household’s own Plaid keys, the two codes that let Twofold ask Plaid for information.</p>
             <p>Twofold also notes when each person signed in and when they last opened it, so that it can end a sign-in after 30 days and show what is new since the last visit.</p>
-            <p>It keeps no record of where a person signs in from. To slow down password guessing it counts recent tries by the device’s address, in memory only, and the count is gone when Twofold is closed.</p>
+            <p>It keeps no record of where a person signs in from. To slow down guessing it counts recent tries at a password by the device’s address, and wrong codes by person, in memory only, and the counts are gone when Twofold is closed.</p>
           </div>
         </section>
 
@@ -135,11 +135,11 @@
               </div>
               <div>
                 <dt>Signing in</dt>
-                <dd>Each person signs in with their own password, of at least eight characters. Twofold stores only a scrambled form of it (a salted scrypt hash), which cannot be turned back into the password. After eight wrong tries in ten minutes from one device, it refuses more until the ten minutes have passed.</dd>
+                <dd>Each person signs in with their own password, of at least eight characters, and can add a second step: a six-digit code from an authenticator app on their phone, asked for after the password, with eight one-time recovery codes for the day the phone is lost. Twofold will not open Plaid’s window for a real bank for a person who has not turned the second step on. Twofold stores only a scrambled form of the password (a salted scrypt hash), which cannot be turned back into the password. It stores the key behind the codes encrypted, and the recovery codes as hashes. After eight wrong tries at a password in ten minutes from one device, or five wrong codes in ten minutes for one person, it refuses more until the ten minutes have passed. Wrong passwords from all the household’s devices together stop at 40 in ten minutes, and then every sign-in waits until the ten minutes have passed.</dd>
               </div>
               <div>
                 <dt>Staying signed in</dt>
-                <dd>A sign-in is remembered for 30 days by a cookie that scripts on the page cannot read, and that the browser does not send with requests from other websites. Twofold stores only a fingerprint of it. Signing out ends it at once, and changing a password signs that person out on their other devices. The browser also remembers two small choices: who signed in last on that device, and whose money was being shown.</dd>
+                <dd>A sign-in is remembered for 30 days by a cookie that scripts on the page cannot read, and that the browser does not send with requests from other websites. Twofold stores only a fingerprint of it. Signing out ends it at once, and changing a password or turning on the second step signs that person out on their other devices. If the household opens Twofold over https, the browser keeps one more cookie, which holds only that fingerprint and cannot sign anyone in. The browser also remembers two small choices: who signed in last on that device, and whose money was being shown.</dd>
               </div>
               <div>
                 <dt>Without a sign-in</dt>
@@ -147,11 +147,11 @@
               </div>
               <div>
                 <dt>Bank connections</dt>
-                <dd>The tokens that let Twofold read a bank, and its secret Plaid key, are encrypted with <span class="nw">AES-256-GCM</span>. The key that locks and unlocks them is random, made on the computer the first time Twofold runs, and kept in its own file beside the database. A copy of the database file alone cannot unlock them. A copy of the whole folder can.</dd>
+                <dd>The tokens that let Twofold read a bank, its secret Plaid key, and the key behind each person’s sign-in codes are encrypted with <span class="nw">AES-256-GCM</span>. The key that locks and unlocks them is random, made on the computer the first time Twofold runs, and kept in its own file beside the database. A copy of the database file alone cannot unlock them. A copy of the whole folder can.</dd>
               </div>
               <div>
                 <dt>If a new bank cannot be saved</dt>
-                <dd>Twofold holds on to the link so that it is not lost. The browser tab at the computer keeps Plaid’s result until the bank is saved, the person gives up on it, or the tab is closed. Plaid accepts that result for 30 minutes only. The link itself, still encrypted, can wait in a file in the data folder, to be saved when Twofold next starts.</dd>
+                <dd>Twofold holds on to the link so that it is not lost. The browser tab at the computer keeps Plaid’s result until the bank is saved, the person gives up on it, or the tab is closed. Plaid accepts that result for 30 minutes only. The link itself, still encrypted, can wait in a file in the data folder, or in the person’s home folder on that computer when the data folder cannot be written, until Twofold has saved the bank.</dd>
               </div>
               <div>
                 <dt>Balances and transactions</dt>
