@@ -83,7 +83,7 @@
               </div>
               <div>
                 <dt>Cash flow</dt>
-                <dd>Money in against money out, the bills coming up, and a warning when an account is about to run short.</dd>
+                <dd>Money in against money out, the bills coming up, and a warning when a checking account is about to run short.</dd>
               </div>
               <div>
                 <dt>Net worth and budgets</dt>
@@ -91,7 +91,7 @@
               </div>
               <div>
                 <dt>Help with cancelling</dt>
-                <dd>The company’s own cancel page, or the steps to follow. Twofold cannot cancel anything itself.</dd>
+                <dd>Steps to follow and, for the companies Twofold knows, a link to their own site. Twofold cannot cancel anything itself.</dd>
               </div>
             </dl>
             <p>What it flags is an estimate from the household’s own history, not a verdict. Each flag about a charge shows the transactions behind it, and either person can mark any flag as sorted or as fine.</p>
@@ -125,9 +125,9 @@
         <section class="sec" aria-labelledby="lives">
           <h2 id="lives">Where the data lives</h2>
           <div class="body">
-            <p>Twofold keeps what it holds on the household’s own computer, nearly all of it in one database file. There is no Twofold server on the internet, and Twofold copies nothing anywhere else unless asked. Either person can download the transactions as a spreadsheet file, and the household makes its own backups.</p>
+            <p>Twofold keeps what it holds on the household’s own computer, nearly all of it in one database file. There is no Twofold server on the internet, and Twofold copies no account or transaction anywhere else unless asked. Either person can download the transactions as a spreadsheet file, and the household makes its own backups.</p>
             <p>The app is set to answer only to the computer it runs on. A phone can open it only through Tailscale, a private network between the household’s own devices that encrypts what passes over it.</p>
-            <p>The only outside service Twofold contacts is Plaid, to fetch accounts and transactions. It has no advertising, no analytics and no tracking.</p>
+            <p>While it runs, the only outside service Twofold contacts is Plaid, to link banks and fetch accounts and transactions. It has no advertising, no analytics and no tracking.</p>
           </div>
         </section>
 
@@ -137,7 +137,7 @@
             <dl class="lines">
               <div>
                 <dt>Signing in</dt>
-                <dd>Each person has their own password, of at least eight characters, and can add a second step: a six-digit code from an authenticator app on their phone, asked for after the password. Twofold will not open Plaid’s window for a real bank for a person who has not turned the second step on. It keeps only a scrambled form of the password, which cannot be turned back into the password. After eight wrong tries at a password in ten minutes from one device, or five wrong codes in ten minutes for one person, it refuses more until the ten minutes have passed.</dd>
+                <dd>Each person has their own password, of at least eight characters, and can add a second step: a six-digit code from an authenticator app on their phone, asked for after the password. Twofold will not open Plaid’s window for a real bank for a person who has not turned the second step on. Once a real bank is linked both people need it, and until a person has turned it on Twofold shows them nothing about the money. That rule waits while the file with Twofold’s encryption key is missing or has changed, because the second step cannot be set up then. Twofold keeps only a scrambled form of the password, which cannot be turned back into the password. After eight wrong tries at a password in ten minutes from one device, or five wrong codes in ten minutes for one person, it refuses more until the ten minutes have passed.</dd>
               </div>
               <div>
                 <dt>Staying signed in</dt>
@@ -145,7 +145,11 @@
               </div>
               <div>
                 <dt>Without a sign-in</dt>
-                <dd>No account, balance or transaction can be read. The sign-in screen is given the two first names and a little about the setup, such as how many banks are linked.</dd>
+                <dd>No account, balance or transaction can be read. The sign-in screen is given the two first names to choose from, and nothing about the banks, the Plaid keys or the money.</dd>
+              </div>
+              <div>
+                <dt>A record of access</dt>
+                <dd>Twofold keeps a record of sign-ins, of refused passwords and codes, and of changes to who can sign in and how, to the Plaid setup and to the linked banks. Both people can read it, and nobody can change it from the app. About twice a year the household checks who can sign in, and records that it did.</dd>
               </div>
               <div>
                 <dt>Bank connections</dt>
@@ -157,7 +161,7 @@
               </div>
               <div>
                 <dt>Other websites</dt>
-                <dd>Twofold refuses any request to change something unless it comes from its own pages. Those pages load nothing from outside except Plaid’s window and merchant logos, which also come from Plaid.</dd>
+                <dd>Twofold refuses any request to change something when another website starts it. Its own pages load nothing from outside except Plaid’s window and merchant logos, which also come from Plaid.</dd>
               </div>
               <div>
                 <dt>Linking a bank</dt>
@@ -174,18 +178,18 @@
         <section class="sec" aria-labelledby="who">
           <h2 id="who">Who can use it</h2>
           <div class="body">
-            <p>Only the two people in the household. There is no sign-up, and nobody else can be given an account.</p>
+            <p>Only the two people in the household. There is no sign-up, and Twofold never holds more than two people.</p>
             <dl class="lines who">
               <div>
                 <dt><span class="dot dot-a" aria-hidden="true"></span>The first person</dt>
-                <dd>Sets Twofold up once, with a first name and a password.</dd>
+                <dd>Sets Twofold up once, with a first name and a password, and is its owner at first.</dd>
               </div>
               <div>
                 <dt><span class="dot dot-b" aria-hidden="true"></span>The second person</dt>
-                <dd>Is added by the first, with a password of their own.</dd>
+                <dd>Is added by the owner, with a password of their own.</dd>
               </div>
             </dl>
-            <p>After that, Twofold refuses to add anyone. Both people see everything in it. There are no roles.</p>
+            <p>While both are there, Twofold refuses to add anyone else. Both people see everything about the money. The owner also looks after who can sign in and the Plaid setup, can hand that role to the other person, and can remove the other person once the banks that person linked have been removed. Being removed ends their access at once.</p>
           </div>
         </section>
 

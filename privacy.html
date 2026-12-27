@@ -36,7 +36,7 @@
       <div class="page">
         <div class="open">
           <h1 class="title">Privacy policy</h1>
-          <p class="dated">Effective 26 December 2026</p>
+          <p class="dated">Effective 27 December 2026</p>
           <p class="note">Twofold is a private money app that two people in one household run on their own computer. This policy says what it reads about them, what it does with that, and how they can have it deleted.</p>
         </div>
 
@@ -44,7 +44,7 @@
           <h2 id="responsible">Who is responsible</h2>
           <div class="body">
             <p>Twofold is run by one private household, for its own use. It is not a company and it is not commercial. It has no customers, it sells nothing and it carries no advertising.</p>
-            <p>The member of the household who set Twofold up is responsible for it and for what this policy says.</p>
+            <p>One of the two, the owner, is responsible for it and for what this policy says. At first that is the person who set Twofold up, and they can hand the role to the other.</p>
           </div>
         </section>
 
@@ -52,7 +52,7 @@
           <h2 id="applies">Who this applies to</h2>
           <div class="body">
             <p>The two people in that household. They are the only people who can sign in to Twofold, so they are its only users. Twofold has no sign-up, and once both of them have a sign-in it refuses to add anyone else.</p>
-            <p>Each of the two can see everything in Twofold, including the accounts the other one linked.</p>
+            <p>Each of the two can see everything about the money in Twofold, including the accounts the other one linked.</p>
           </div>
         </section>
 
@@ -67,7 +67,7 @@
               </div>
               <div>
                 <dt>Transactions</dt>
-                <dd>For each one: the date, the amount, the bank’s description, the merchant’s name, a category, whether it is still pending, and the web address of the merchant’s logo. Twofold asks for up to two years of history from before the bank was linked. After that it checks for new transactions about every six hours while it is running.</dd>
+                <dd>For each one: the date, the amount, the bank’s description, the merchant’s name, a category, whether it is still pending, and the web address of the merchant’s logo. Twofold asks for up to two years of history from before the bank was linked. After that it checks for new transactions about every six hours while it is running, when one of the two asks it to, and more often while older history is still arriving or after a check has failed.</dd>
               </div>
               <div>
                 <dt>The connection</dt>
@@ -85,8 +85,9 @@
 
             <h3>What the two people add themselves</h3>
             <p>A first name and a password each, and for a person who has turned on the second step at sign-in, the key behind its codes and eight recovery codes. Then the choices they make in Twofold: whose each account is and whether to hide it, the category of a transaction or a merchant, notes on transactions, transactions to leave out of the totals, whether a merchant counts as a subscription, a bill or neither, budgets, which flags they have marked as sorted or as fine, and settings, which include the household’s own Plaid keys, the two codes that let Twofold ask Plaid for information.</p>
-            <p>Twofold also notes when each person signed in and when they last opened it, so that it can end a sign-in after 30 days and show what is new since the last visit.</p>
-            <p>It keeps no record of where a person signs in from. To slow down guessing it counts recent tries at a password by the device’s address, and wrong codes by person, in memory only, and the counts are gone when Twofold is closed.</p>
+            <p>Twofold also notes when each person signed in and when they last opened it, so that it can end a sign-in after 30 days and show what is new since the last visit. Settings also shows each of them when the other last opened Twofold, on how many devices the other is signed in, and whether the other’s second step is on.</p>
+            <p>It keeps a record of sign-ins, of refused passwords and codes, and of changes to who can sign in and how, to the Plaid setup and to the linked banks. A line gives the first name, what happened, when, and whether it was at the computer itself or from another device. A line about a bank names the bank too. It holds no device’s address or name, no password, no code and no amount of money. Both people can read the record. A line is deleted after about 400 days, or sooner once there are more than 1,000 refused tries, 500 sign-ins or 200 lines of any other kind.</p>
+            <p>To slow down guessing, Twofold counts recent tries at a password by the device’s address, and wrong codes by person, in memory only, and the counts are gone when Twofold is closed.</p>
           </div>
         </section>
 
@@ -127,7 +128,7 @@
             <dl class="lines">
               <div>
                 <dt>Where it is kept</dt>
-                <dd>On the household’s own computer, in Twofold’s data folder: one database file, with the key described below in a file beside it. Twofold copies nothing anywhere else unless asked, and it tells browsers not to keep a copy of the figures it sends them. A backup is a copy of that folder that the household makes itself, and a downloaded spreadsheet is a copy on the device it was saved to.</dd>
+                <dd>On the household’s own computer, in Twofold’s data folder: one database file, with the key described below in a file beside it. Twofold copies no account or transaction anywhere else unless asked, and it tells browsers not to keep a copy of the figures it sends them. A backup is a copy of that folder that the household makes itself, and a downloaded spreadsheet is a copy on the device it was saved to.</dd>
               </div>
               <div>
                 <dt>Reaching the app</dt>
@@ -135,7 +136,7 @@
               </div>
               <div>
                 <dt>Signing in</dt>
-                <dd>Each person signs in with their own password, of at least eight characters, and can add a second step: a six-digit code from an authenticator app on their phone, asked for after the password, with eight one-time recovery codes for the day the phone is lost. Twofold will not open Plaid’s window for a real bank for a person who has not turned the second step on. Twofold stores only a scrambled form of the password (a salted scrypt hash), which cannot be turned back into the password. It stores the key behind the codes encrypted, and the recovery codes as hashes. After eight wrong tries at a password in ten minutes from one device, or five wrong codes in ten minutes for one person, it refuses more until the ten minutes have passed. Wrong passwords from all the household’s devices together stop at 40 in ten minutes, and then every sign-in waits until the ten minutes have passed.</dd>
+                <dd>Each person signs in with their own password, of at least eight characters, and can add a second step: a six-digit code from an authenticator app on their phone, asked for after the password, with eight one-time recovery codes for the day the phone is lost. Twofold will not open Plaid’s window for a real bank for a person who has not turned the second step on. Once a real bank is linked both people need it, and until a person has turned it on Twofold shows them nothing about the money. That rule waits while the file with Twofold’s encryption key is missing or has changed, because the second step cannot be set up then. Twofold stores only a scrambled form of the password (a salted scrypt hash), which cannot be turned back into the password. It stores the key behind the codes encrypted, and the recovery codes as hashes. After eight wrong tries at a password in ten minutes from one device, or five wrong codes in ten minutes for one person, it refuses more until the ten minutes have passed. Wrong passwords from all the household’s devices together stop at 40 in ten minutes, and then every sign-in waits until the ten minutes have passed.</dd>
               </div>
               <div>
                 <dt>Staying signed in</dt>
@@ -143,7 +144,7 @@
               </div>
               <div>
                 <dt>Without a sign-in</dt>
-                <dd>No account, balance or transaction can be read. The sign-in screen is given the two first names and a little about the setup, such as how many banks are linked.</dd>
+                <dd>No account, balance or transaction can be read. The sign-in screen is given the two first names to choose from, and nothing about the banks, the Plaid keys or the money.</dd>
               </div>
               <div>
                 <dt>Bank connections</dt>
@@ -151,7 +152,7 @@
               </div>
               <div>
                 <dt>If a new bank cannot be saved</dt>
-                <dd>Twofold holds on to the link so that it is not lost. The browser tab at the computer keeps Plaid’s result until the bank is saved, the person gives up on it, or the tab is closed. Plaid accepts that result for 30 minutes only. The link itself, still encrypted, can wait in a file in the data folder, or in the person’s home folder on that computer when the data folder cannot be written, until Twofold has saved the bank.</dd>
+                <dd>Twofold holds on to the link so that it is not lost. The browser tab at the computer keeps Plaid’s result until the bank is saved, the person gives up on it, or the tab is closed. Plaid accepts that result for 30 minutes only. The link itself, still encrypted and with the bank’s name beside it, can wait in a file in the data folder, or, when that folder cannot be written, in the home folder of the Windows account that runs Twofold, until Twofold has saved the bank.</dd>
               </div>
               <div>
                 <dt>Balances and transactions</dt>
@@ -163,7 +164,7 @@
               </div>
               <div>
                 <dt>Other websites</dt>
-                <dd>Twofold refuses any request to change something unless it comes from its own pages, and it does not answer under a web address it does not expect. Its pages may load scripts only from Twofold itself and from Plaid, and other sites cannot show them inside a frame.</dd>
+                <dd>Twofold refuses any request to change something when another website starts it, and it does not answer under a web address it does not expect. Its pages may load scripts only from Twofold itself and from Plaid, and other sites cannot show them inside a frame.</dd>
               </div>
               <div>
                 <dt>The log</dt>
@@ -171,7 +172,7 @@
               </div>
               <div>
                 <dt>Keeping it up to date</dt>
-                <dd>Windows and Tailscale are set to update themselves. Once a month the household checks the software Twofold is built on for known flaws. A serious flaw is fixed within seven days of being found, any other within 30.</dd>
+                <dd>Windows and Tailscale are set to update themselves. Once a month the household checks the software Twofold is built on for known flaws. A serious flaw is fixed within seven days of being found, any other within 30. If there is no fix by then, phone access is switched off or Twofold is stopped until there is one.</dd>
               </div>
             </dl>
           </div>
@@ -181,8 +182,8 @@
           <h2 id="sharing">Sharing</h2>
           <div class="body">
             <p>Twofold does not share the information with anyone. It is not sold, and it is not given to advertisers, data brokers or any other business.</p>
-            <p>The only outside service Twofold contacts is Plaid, which is where the information comes from. To fetch it, Twofold sends Plaid its own Plaid keys and the token for the bank it is reading. When a bank is linked or signed in to again, and when Plaid keys are saved in Settings, it also sends a short label for one of the two people: the one who linked the bank, or the one saving the keys. The label holds no name.</p>
-            <p>The app’s screens load Plaid’s window and the logos of merchants from Plaid. Nothing else on them comes from outside the computer.</p>
+            <p>While it runs, the only outside service Twofold contacts is Plaid, which is where the information comes from. The monthly check for known flaws looks up software versions on the internet and sends nothing about the two people. To fetch the information, Twofold sends Plaid its own Plaid keys and the token for the bank it is reading. When a bank is linked or signed in to again, and when Plaid keys are saved in Settings, it also sends a short label for one of the two people: the one who linked the bank, or the one saving the keys. The label holds no name.</p>
+            <p>The app’s screens load Plaid’s window and the logos of merchants from Plaid, so Plaid can see the internet address of the computer or phone that loads them. Nothing else on the screens comes from outside the computer.</p>
             <p>Plaid handles what it collects under its own <a href="https://plaid.com/legal/#end-user-privacy-policy" rel="noreferrer">End User Privacy Policy</a>.</p>
           </div>
         </section>
@@ -195,11 +196,15 @@
             <dl class="lines">
               <div>
                 <dt>One bank</dt>
-                <dd>Press “Remove this bank” on the Banks screen. Twofold first tells Plaid to end the link. Then it deletes the bank, its accounts, their balance history, every transaction from them, and any notes or category changes on those transactions. It does not wipe the space these records filled in the database file, so a search of that file, or of a backup made afterwards, can still find them until that space is used again or the data folder is deleted. If Plaid cannot be reached, or no longer accepts Twofold’s Plaid keys, nothing is removed until that is put right. If Twofold can no longer end the link itself, because its key file has changed or Plaid does not recognise the link, it says so and offers to remove the bank from Twofold only. The link then stays at Plaid until it is ended there.</dd>
+                <dd>Press “Remove this bank” on the Banks screen. Twofold first tells Plaid to end the link. Then it deletes the bank, its accounts, their balance history, every transaction from them, any notes or category changes on those transactions, and the flags about them. An account that is also linked through another sign-in at the bank stays under that one, with its notes and category changes. Twofold also clears the space these records filled in the database file, so a search of that file, or of a backup made afterwards, no longer finds them. If that step cannot finish, for example because the disk is full, it is done when Twofold next starts. The bank’s name stays in the record of sign-ins and changes until those lines are deleted. Backups made before the removal still hold all of it, and the computer’s disk can keep traces of a deleted or rewritten file until that space is used again. If Plaid cannot be reached, or no longer accepts Twofold’s Plaid keys, nothing is removed until that is put right, and only the owner can change the keys. If Twofold can no longer end the link itself, because its key file is missing or has changed, or because Plaid does not recognise the link, it says so and offers to remove the bank from Twofold only. The link then stays at Plaid until it is ended there.</dd>
+              </div>
+              <div>
+                <dt>One person</dt>
+                <dd>The owner, the household member who looks after Twofold, can remove the other person, once the banks that person linked have been removed. An owner who wants to be removed hands that role over first. The removed person’s password, their sign-ins, the key behind their codes and their recovery codes are deleted at once, and accounts marked as theirs become joint. The notes they wrote on the transactions that are left, and the other choices they made, stay without their name. Their first name stays in the record of sign-ins and changes until those lines are deleted.</dd>
               </div>
               <div>
                 <dt>Everything</dt>
-                <dd>Remove every bank. Then, at the computer, close Twofold, delete its data folder, and delete that folder from the Recycle Bin as well. That removes everything in the folder, including what removing a bank leaves behind, such as budgets, choices about merchants, the record of old flags and how they were marked, settings, the two sign-ins and the key file.</dd>
+                <dd>Remove every bank. Then, at the computer, close Twofold, delete its data folder, and delete that folder from the Recycle Bin as well. That removes everything in the folder, including what removing a bank leaves behind, such as budgets, choices about merchants and answers to flags about them, the record of sign-ins and changes, settings, the two sign-ins and the key file.</dd>
               </div>
               <div>
                 <dt>Backups</dt>
