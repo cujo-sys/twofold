@@ -646,8 +646,8 @@ main {
     break-inside: avoid;
   }
 
-  /* On paper a link has to show where it goes. */
-  main a[href^='https']::after {
+  /* On paper a link has to show where it goes, unless its words are already the address (those links carry nw). */
+  main a[href^='https']:not(.nw)::after {
     content: ' (' attr(href) ')';
     color: var(--ink-2);
   }

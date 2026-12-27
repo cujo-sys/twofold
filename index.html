@@ -94,7 +94,7 @@
                 <dd>The company’s own cancel page, or the steps to follow. Twofold cannot cancel anything itself.</dd>
               </div>
             </dl>
-            <p>What it flags is an estimate from the household’s own history, not a verdict. Each flag shows the transactions behind it, and either person can mark it as sorted or as fine.</p>
+            <p>What it flags is an estimate from the household’s own history, not a verdict. Each flag about a charge shows the transactions behind it, and either person can mark any flag as sorted or as fine.</p>
           </div>
         </section>
 
@@ -116,7 +116,7 @@
                 <dd>The bank’s name, whether the connection is working, and when the permission given at the bank runs out.</dd>
               </div>
             </dl>
-            <p>It also asks permission to see loan and investment accounts, so that their balances count toward net worth. It does not read holdings, trades or the terms of a loan.</p>
+            <p>Where Plaid allows it, Twofold also asks permission to see loan and investment accounts, so that their balances count toward net worth. It does not read holdings, trades or the terms of a loan.</p>
             <p>Twofold can only read. Nothing in it can move money, make a payment or change anything at a bank.</p>
             <p>It never sees a bank password. Bank sign-in details are typed into Plaid’s own window, or into the bank’s own page that it opens, and never reach Twofold.</p>
           </div>
@@ -125,7 +125,7 @@
         <section class="sec" aria-labelledby="lives">
           <h2 id="lives">Where the data lives</h2>
           <div class="body">
-            <p>Twofold keeps what it holds on the household’s own computer, nearly all of it in one database file. There is no Twofold server on the internet, and Twofold makes no copy anywhere else.</p>
+            <p>Twofold keeps what it holds on the household’s own computer, nearly all of it in one database file. There is no Twofold server on the internet, and Twofold copies nothing anywhere else unless asked. Either person can download the transactions as a spreadsheet file, and the household makes its own backups.</p>
             <p>The app is set to answer only to the computer it runs on. A phone can open it only through Tailscale, a private network between the household’s own devices that encrypts what passes over it.</p>
             <p>The only outside service Twofold contacts is Plaid, to fetch accounts and transactions. It has no advertising, no analytics and no tracking.</p>
           </div>
@@ -141,7 +141,7 @@
               </div>
               <div>
                 <dt>Staying signed in</dt>
-                <dd>A sign-in lasts 30 days on a device and ends at once on signing out. Changing a password signs that person out on their other devices.</dd>
+                <dd>A sign-in lasts 30 days on a device, and signing out ends that sign-in at once. Changing a password signs that person out on their other devices.</dd>
               </div>
               <div>
                 <dt>Without a sign-in</dt>
@@ -162,6 +162,10 @@
               <div>
                 <dt>Linking a bank</dt>
                 <dd>A new bank can be linked only at the computer itself, by someone who is signed in.</dd>
+              </div>
+              <div>
+                <dt>Keeping it up to date</dt>
+                <dd>Windows and Tailscale are set to update themselves. Once a month the household checks the software Twofold is built on for known flaws.</dd>
               </div>
             </dl>
           </div>
@@ -188,7 +192,7 @@
         <section class="sec" aria-labelledby="questions">
           <h2 id="questions">Questions</h2>
           <div class="body">
-            <p>Questions about Twofold or about these pages can be sent through <a href="https://github.com/cujo-sys/twofold/issues">the project’s contact page</a>.</p>
+            <p>Questions about Twofold or about these pages can be asked on <a href="https://github.com/cujo-sys/twofold/issues">the project’s issues page on GitHub</a>. Writing there needs a GitHub account, and anything written there is public, so leave out anything private.</p>
           </div>
         </section>
       </div>
